@@ -71,4 +71,4 @@ While the old calendar should be able to use the upgraded VTCalendar database wi
 
 9. Access your calendar at the same URL used in step 4. Login to the calendar by using the "Update" link in the upper right.
 
-If you encountered during the install process, please see the "Getting Help" section on the Documentation page.
+If you encountered during the install process, please see the ["Getting Help"](http://vtcalendar.sourceforge.net/docs/) section on the Documentation page.
