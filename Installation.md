@@ -49,10 +49,10 @@ While the old calendar should be able to use the upgraded VTCalendar database wi
 
 3. Optionally grant write access to your Web server to the VTCalendar folder. This will make step 6 easier, but it is not required.
 
-4. Point your Web browser to your Web server. The URL must include the folder name which VTCalendar is in. (Example: `http://www.myserver.edu/vtcalendar/`)
+4. Point your Web browser to your Web server. The URL must include the folder name which VTCalendar is in. (Example: `http://www.example.com/vtcalendar/`)
 
 5. Click the link to go to the installer page. If you do not see this link, add `install/` to the end of the URL in step 
-(4.) (Example: `http://www.myserver.edu/vtcalendar/install/`)
+(4.) (Example: `http://www.example.com/vtcalendar/install/`)
 
 6. Complete all three installation wizards which will 1) configure VTCalendar, 2) create/upgrade the database, and 3) create a main admin account.
 
