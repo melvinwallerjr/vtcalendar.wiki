@@ -9,5 +9,5 @@ This project is a clone of the [SourceForge](https://sourceforge.net/) project b
 The initial purpose for this project is to offer code corrections, requested enhancements, and resolve other issues from the original project. I don't claim any ownership or license to the project, code, or any of its derivatives and all claims must be directed to Virginia Tech. It is my hope that Virginia Tech will take the project enhancements that I'm offering and incorporate them into the original project.
 
 ## Upcoming Updates
-1. Upcoming Release: Implementation of multi-language support.
+1. Implementation of multi-language support.
 2. Future Release: Make the project use a mobile first, responsive design approach.
